@@ -1,15 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-website-url.example.com/about.html</loc>
+    <loc>https://lebronpendles.github.io/about.html</loc>
     <lastmod>2026-12-03T20:07:39.653Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/nebraska-huskers-volleyball-womens /index.html</loc>
-    <lastmod>2026-12-04T00:38:17.534Z</lastmod>
-  </url>
-  <url>
-    <loc>https://your-website-url.example.com/index.html</loc>
-    <lastmod>2026-12-03T20:08:22.184Z</lastmod>
+    <loc>https://lebronpendles.github.io/index.html</loc>
+    <lastmod>2026-12-07T01:10:24.022Z</lastmod>
   </url>
 </urlset>
